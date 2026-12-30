@@ -4,62 +4,65 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>RobloxAutopilot</title>
-  <meta name="description" content="RobloxAutopilot creates and manages original animated Roblox short videos.">
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #101323;
-      color: #fff;
-      text-align: center;
-    }
-    header { padding: 70px 20px 45px; }
-    h1 { font-size: 42px; margin-bottom: 12px; }
-    p { color: #c4c8d8; line-height: 1.7; }
-    main {
-      max-width: 700px;
-      margin: auto;
-      padding: 20px;
-    }
-    .links { margin-top: 40px; }
-    a {
-      display: inline-block;
-      margin: 10px;
-      color: #a9baff;
-      text-decoration: none;
-    }
-    footer {
-      margin-top: 70px;
-      padding: 25px;
-      border-top: 1px solid #30354b;
-      color: #999;
-    }
-  </style>
+  <meta name="description" content="RobloxAutopilot creates and manages original animated short videos in a blocky game style.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a9baff'/%3E%3Cpath d='M12 9l11 7-11 7z' fill='%23101323'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>RobloxAutopilot</h1>
-    <p>Original Roblox Stories. Animated Automatically.</p>
-  </header>
-
-  <main>
-    <h2>About RobloxAutopilot</h2>
-    <p>
-      RobloxAutopilot is a creative video production project
-      focused on creating original animated Roblox short videos.
-      It combines storytelling, 3D animation, voice narration
-      and video editing.
-    </p>
-
-    <div class="links">
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">RobloxAutopilot</a>
+      <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
       <a href="terms.html">Terms of Service</a>
       <a href="privacy.html">Privacy Policy</a>
+      </nav>
     </div>
+  </header>
+
+  <main class="wrap">
+    <div class="intro">
+      <h1>RobloxAutopilot</h1>
+      <p class="lead">Original Roblox Stories. Animated Automatically.</p>
+    </div>
+
+    <h2>About RobloxAutopilot</h2>
+    <p>RobloxAutopilot is a creative video production project. Its software turns original short stories into animated vertical videos of about 90 seconds, with blocky, game-style characters. It combines storytelling, 3D animation, voice narration, music, subtitles and video editing.</p>
+    <p>The software runs on the operator's own computer and is made for the operator's own channels. It is not an online service: this website has no sign-up, no login and no download.</p>
+
+    <h2>What the software does</h2>
+    <ol>
+      <li><strong>Story.</strong> It takes a prepared story, or has a new one written by an AI service, and checks that it does not repeat an earlier one.</li>
+      <li><strong>Voice and pictures.</strong> A computer-generated voice narrates the story. The scenes are rendered in 3D on the computer, or created by an AI video service if that is switched on.</li>
+      <li><strong>Editing.</strong> Voice, scenes, music, sound effects and subtitles become one finished video.</li>
+      <li><strong>Publishing.</strong> After the operator has approved a platform, the software can send finished videos to the operator's own YouTube channel or TikTok account.</li>
+    </ol>
+
+    <h2>YouTube and TikTok connection</h2>
+    <p>Accounts are connected through the official sign-in pages of Google and TikTok (OAuth). The software never sees the account password. It uses the official YouTube Data API and TikTok Content Posting API.</p>
+    <ul>
+      <li><strong>YouTube:</strong> uploads videos, shows which channel is connected and checks the status of uploaded videos.</li>
+      <li><strong>TikTok:</strong> by default, sends the video to the account as a draft. The account owner then reviews and posts it in the TikTok app.</li>
+    </ul>
+    <p>The <a href="privacy.html">Privacy Policy</a> explains which data this involves and how to withdraw access.</p>
+
+    <div class="note">
+      <p><strong>Project status, December 30, 2026:</strong> RobloxAutopilot is in development and runs in test mode. Publishing to YouTube and TikTok is built in, but it is not in operation yet.</p>
+    </div>
+
+    <h2>Terms, privacy and contact</h2>
+    <ul>
+      <li><a href="terms.html">Terms of Service</a></li>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="https://github.com/zinexlp-dev/robloxautopilot-legal/issues">Contact through GitHub Issues</a> (public, needs a GitHub account)</li>
+    </ul>
   </main>
 
   <footer>
-    © 2026 RobloxAutopilot
+    <div class="wrap">
+      <p>© 2026 RobloxAutopilot · <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a> · <a href="https://github.com/zinexlp-dev/robloxautopilot-legal/issues">Contact</a></p>
+      <p>RobloxAutopilot is an independent project. It is not affiliated with or endorsed by Roblox Corporation, TikTok, YouTube or Google.</p>
+    </div>
   </footer>
 </body>
 </html>

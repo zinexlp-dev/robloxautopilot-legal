@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | RobloxAutopilot</title>
+  <meta name="description" content="How RobloxAutopilot handles account data, access tokens and AI services.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a9baff'/%3E%3Cpath d='M12 9l11 7-11 7z' fill='%23101323'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">RobloxAutopilot</a>
+      <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html" aria-current="page">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="intro">
+      <h1>Privacy Policy</h1>
+      <p class="date">Last updated: December 30, 2026</p>
+      <p class="lead">This policy explains which data the RobloxAutopilot website and software handle, where the data goes, and how to withdraw access to a connected account.</p>
+    </div>
+
+    <div class="note">
+      <p><strong>In short</strong></p>
+      <ul>
+        <li>The software runs on the operator's own computer. There is no RobloxAutopilot server that collects user data.</li>
+        <li>Accounts are connected on the pages of Google and TikTok. The software never receives your password.</li>
+        <li>Account data and access tokens are not sent to AI services, not sold and not used for advertising.</li>
+        <li>The project is in test mode. Uploading to YouTube and TikTok is built in, but not in operation yet.</li>
+      </ul>
+    </div>
+
+    <div class="note">
+    <ol class="toc">
+      <li><a href="#controller">Who is responsible</a></li>
+      <li><a href="#website">This website</a></li>
+      <li><a href="#oauth">Connecting YouTube and TikTok (OAuth)</a></li>
+      <li><a href="#data">Account data and tokens we process</a></li>
+      <li><a href="#storage">How tokens are stored</a></li>
+      <li><a href="#services">AI, voice and video services that can be used</a></li>
+      <li><a href="#transfers">Data sent to Google and TikTok</a></li>
+      <li><a href="#legal">Legal bases</a></li>
+      <li><a href="#retention">How long data is kept</a></li>
+      <li><a href="#revoke">Withdrawing access and deleting data</a></li>
+      <li><a href="#rights">Your rights</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact for privacy requests</a></li>
+    </ol>
+    </div>
+
+    <h2 id="controller">1. Who is responsible</h2>
+    <p>The operator of the RobloxAutopilot project is responsible for the data processing described here. The operator runs the GitHub account <a href="https://github.com/zinexlp-dev">zinexlp-dev</a> and can be reached as described under <a href="#contact">Contact</a>. In this policy, “we” means this operator.</p>
+    <p>At present, the operator uses the software for the operator's own channels. There is no public sign-up. The policy applies in the same way to every account that is connected to our installation of the software.</p>
+
+    <h2 id="website">2. This website</h2>
+    <p>These pages have no cookies, no analytics, no advertising, no forms and no content loaded from other companies.</p>
+    <p>The website is hosted by GitHub Pages. GitHub states that it logs and stores the IP address of visitors for security purposes, whether or not they are signed in to GitHub. Details are in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+
+    <h2 id="oauth">3. Connecting YouTube and TikTok (OAuth)</h2>
+    <p>The software uses <strong>YouTube API Services</strong> and the <strong>TikTok Content Posting API</strong>. An account is connected like this:</p>
+    <ol>
+      <li>The software opens the official sign-in page of Google or TikTok in the browser.</li>
+      <li>You sign in there and see which permissions are requested. You can refuse.</li>
+      <li>Google or TikTok sends a one-time code back to the software on the same computer.</li>
+      <li>The software exchanges this code for access tokens directly with Google or TikTok over an encrypted connection (HTTPS).</li>
+    </ol>
+    <p>The sign-in uses PKCE and a random check value, which protect the one-time code against misuse.</p>
+    <div class="scroll" role="region" aria-label="Requested permissions" tabindex="0">
+      <table>
+        <tr><th>Platform</th><th>Permission</th><th>What the software uses it for</th></tr>
+        <tr><td>YouTube</td><td><code>youtube.upload</code></td><td>Uploading videos with title, description, tags, visibility and publishing time</td></tr>
+        <tr><td>YouTube</td><td><code>youtube.readonly</code></td><td>Showing the name of the connected channel and checking the status of uploaded videos. Google grants this permission for more YouTube account data than that. The software does not request the rest.</td></tr>
+        <tr><td>TikTok</td><td><code>user.info.basic</code></td><td>Showing which account is connected</td></tr>
+        <tr><td>TikTok</td><td><code>video.upload</code></td><td>Default mode: sending a video to the account as a draft</td></tr>
+        <tr><td>TikTok</td><td><code>video.publish</code></td><td>Only if direct posting is switched on: posting a video and reading the posting options of the account</td></tr>
+      </table>
+    </div>
+    <p>The <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://www.tiktok.com/legal/page/eea/privacy-policy/en">TikTok Privacy Policy</a> apply to what these companies do with the data.</p>
+
+    <h2 id="data">4. Account data and tokens we process</h2>
+    <ul>
+      <li><strong>Tokens:</strong> access token, refresh token, expiry time and granted permissions. For TikTok, also the account identifier (<code>open_id</code>).</li>
+      <li><strong>YouTube account:</strong> channel ID and channel name.</li>
+      <li><strong>TikTok account:</strong> account identifier and display name. With direct posting, also the username and the posting options that TikTok allows for the account.</li>
+      <li><strong>Uploads:</strong> the video or upload ID, link, time, status and error messages of videos that the software has sent.</li>
+      <li><strong>Technical log:</strong> time, step and result of what the software does. Known access keys and tokens are removed before an entry is written.</li>
+    </ul>
+    <p>We do not receive your password. The software does not read private messages, comments, follower lists or viewing history.</p>
+    <p>We use this data only to connect the account, send videos, show their status and fix errors.</p>
+
+    <h2 id="storage">5. How tokens are stored</h2>
+    <p>Tokens are saved in files on the computer that runs the software, not on this website or in this GitHub repository.</p>
+    <ul>
+      <li><strong>On Windows, where we run the software, the token files are encrypted</strong> with the Windows Data Protection API (DPAPI). The encryption is tied to the Windows user account.</li>
+      <li>This protects the files if they are copied or opened by another Windows user. It does not protect against someone who controls the Windows user account itself, or against malicious software running in it.</li>
+      <li>On other operating systems, the software does not encrypt the token files. It only restricts the file permissions.</li>
+      <li>The local database, the log and the settings file are not encrypted by the software. The database holds the names, IDs and upload data listed above, but no tokens. The settings file holds the project's own keys for the services it uses.</li>
+    </ul>
+    <p>No storage method is completely secure.</p>
+
+    <h2 id="services">6. AI, voice and video services that can be used</h2>
+    <p>Which services are active depends on the settings. A service receives data only when it is switched on. As with any internet connection, it also sees the IP address of the computer.</p>
+    <div class="scroll" role="region" aria-label="AI, voice and video services" tabindex="0">
+      <table>
+        <tr><th>Service</th><th>Purpose</th><th>Data sent</th></tr>
+        <tr><td>Claude API by Anthropic (<a href="https://www.anthropic.com/legal/privacy">privacy policy</a>)</td><td>Writing stories, planning scenes</td><td>Writing instructions, story text, titles and short summaries of earlier stories</td></tr>
+        <tr><td>ElevenLabs (<a href="https://elevenlabs.io/privacy-policy">privacy policy</a>)</td><td>Narration voice</td><td>Text of the narration, chosen voice and voice settings</td></tr>
+        <tr><td>Microsoft Edge read-aloud service (<a href="https://www.microsoft.com/en-us/privacy/privacystatement">privacy statement</a>)</td><td>Voice for test videos</td><td>Text of the narration</td></tr>
+        <tr><td>fal.ai, including the video models offered there (<a href="https://fal.ai/legal/privacy-policy">privacy policy</a>)</td><td>AI video scenes</td><td>Scene descriptions and pictures of the fictional characters</td></tr>
+      </table>
+    </div>
+    <p>The software can also render scenes on the computer itself. No scene data is sent to a video service in that case.</p>
+    <p><strong>The software does not send these services any YouTube or TikTok tokens, account names or account IDs.</strong></p>
+
+    <h2 id="transfers">7. Data sent to Google and TikTok</h2>
+    <ul>
+      <li><strong>Google (YouTube):</strong> the video file, title, description, tags, category, language, visibility, publishing time, the “made for kids” setting and the label for AI-generated content, together with the access token.</li>
+      <li><strong>TikTok, draft mode:</strong> the video file and its technical details, together with the access token. The caption and labels are added by the account owner in the TikTok app.</li>
+      <li><strong>TikTok, direct posting:</strong> also the caption, visibility, interaction settings and the label for AI-generated content.</li>
+    </ul>
+    <p>A published video can be seen by others as set on the platform.</p>
+    <p>Google, TikTok, GitHub and the AI services can process data outside your country, including outside the European Economic Area. Their privacy policies explain where they do this and which safeguards they use.</p>
+    <p>Apart from this, we pass on data only if the law requires it. We do not sell data.</p>
+
+    <h2 id="legal">8. Legal bases</h2>
+    <p>Where the EU General Data Protection Regulation (GDPR) applies, we rely on:</p>
+    <ul>
+      <li><strong>your consent</strong> (Art. 6(1)(a)) for connecting an account and accessing its data. You can withdraw it at any time for the future.</li>
+      <li><strong>our legitimate interests</strong> (Art. 6(1)(f)) for a technical log, finding errors, avoiding double uploads and providing this website securely;</li>
+      <li><strong>legal obligations</strong> (Art. 6(1)(c)) where the law requires us to process data.</li>
+    </ul>
+    <p>Connecting an account is voluntary. Without it, the software can still produce videos, but it cannot send them to YouTube or TikTok. We do not make automated decisions about people.</p>
+
+    <h2 id="retention">9. How long data is kept</h2>
+    <div class="scroll" role="region" aria-label="Storage periods" tabindex="0">
+      <table>
+        <tr><th>Data</th><th>Storage period</th></tr>
+        <tr><td>Tokens</td><td>Until we delete them. Renewed tokens replace the old ones. There is no automatic deletion after a fixed time.</td></tr>
+        <tr><td>Channel or account name from the connection check</td><td>Until the next check replaces it or we delete it</td></tr>
+        <tr><td>Upload records and finished videos</td><td>Until we delete them. They are needed to avoid duplicate stories and double uploads.</td></tr>
+        <tr><td>Voice recordings and scene clips used to make a video</td><td>Deleted automatically about 14 days after the last change to a finished video, once no upload is open</td></tr>
+        <tr><td>Technical log file</td><td>Limited by size, not by time: the oldest entries are overwritten. Event entries in the database stay until we delete them.</td></tr>
+      </table>
+    </div>
+    <p>Google, TikTok, GitHub and the AI services set their own storage periods.</p>
+
+    <h2 id="revoke">10. Withdrawing access and deleting data</h2>
+    <p>You can withdraw access at any time, directly with the platform:</p>
+    <ul>
+      <li><strong>YouTube:</strong> open the <a href="https://security.google.com/settings/security/permissions">Google security settings</a>, select this app and remove its access.</li>
+      <li><strong>TikTok:</strong> open the settings in the TikTok app, find the list of apps and services that have access to your account, and remove this app.</li>
+    </ul>
+    <p>The software then can no longer use the account. <strong>It does not yet have its own “disconnect” button, and withdrawing access does not automatically delete the token file and stored account data on our computer.</strong> We delete them by hand.</p>
+    <p>If you ask us to delete your data, or tell us that you have withdrawn access, we delete the stored tokens and account data of that connection as soon as possible and within 7 calendar days, unless the law requires us to keep them.</p>
+    <p>Videos that are already on YouTube or TikTok are not removed by this. You can delete them on the platform.</p>
+
+    <h2 id="rights">11. Your rights</h2>
+    <p>Under the GDPR, and depending on the situation, you have the right to access, correct, delete, restrict or receive a copy of your personal data. You can object to processing that is based on legitimate interests, and withdraw consent for the future. You can also complain to a data protection supervisory authority, for example where you live.</p>
+
+    <h2 id="children">12. Children</h2>
+    <p>This website and the software do not knowingly collect personal data from children. Our videos are watched on YouTube and TikTok, where the rules and privacy policies of those platforms apply.</p>
+
+    <h2 id="changes">13. Changes to this policy</h2>
+    <p>We update this policy when the software or the way it handles data changes. The date at the top shows the latest version. Earlier versions can be seen in the <a href="https://github.com/zinexlp-dev/robloxautopilot-legal/commits/main/privacy.html">public change history</a>.</p>
+
+    <h2 id="contact">14. Contact for privacy requests</h2>
+    <p>Please open an issue in our GitHub repository: <a href="https://github.com/zinexlp-dev/robloxautopilot-legal/issues">github.com/zinexlp-dev/robloxautopilot-legal/issues</a>. You need a GitHub account for this.</p>
+    <div class="note">
+      <p><strong>Issues are public.</strong> Do not post personal data, account names, tokens or passwords there. Only write that you have a privacy request and what it is about in general terms. We will then agree with you on a suitable way to exchange details.</p>
+      <p>There is currently no email address or other private contact channel for this project.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 RobloxAutopilot · <a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a> · <a href="https://github.com/zinexlp-dev/robloxautopilot-legal/issues">Contact</a></p>
+      <p>RobloxAutopilot is an independent project. It is not affiliated with or endorsed by Roblox Corporation, TikTok, YouTube or Google.</p>
+    </div>
+  </footer>
+</body>
+</html>
